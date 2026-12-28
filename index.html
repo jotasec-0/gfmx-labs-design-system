@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Design system da GFMX Labs</title>
+<meta name="claude:search" content="Guia visual da marca GFMX Labs para o marketing: logo, cores, tipografia, espaços, geometria, botões, componentes, ícones, tom de voz e modelos de peças. Página escura em português, com exemplos ao vivo e medidas. Também chamado de brand guide, manual de marca ou identidade visual.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="logo/svg/emblema-escuro.svg">
+<link rel="stylesheet" href="tokens/tokens.css">
+<link rel="stylesheet" href="componentes/componentes.css">
+<style>
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;color-scheme:dark}
+body{margin:0;overflow-x:clip}
+.w{max-width:1168px;margin:auto;padding-inline:24px}
+nav{position:sticky;top:0;z-index:5;background:var(--gfmx-void);border-bottom:1px solid var(--gfmx-linha)}
+nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:14px 10px;color:var(--gfmx-cinza);font-size:.875rem;text-decoration:none}
+nav a:first-child{margin-left:-10px}nav a:hover{color:var(--gfmx-osso)}
+.capa{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:center;padding-block:88px 96px}
+.capa .gfmx-apoio{margin-top:28px;max-width:40ch}
+.capa .gfmx-display{font-size:clamp(2.5rem,1rem + 5vw,5.25rem)}
+section{padding-block:clamp(72px,9vw,120px);border-top:1px solid var(--gfmx-linha);background:var(--gfmx-void);color:var(--gfmx-osso)}
+.alt{background:var(--gfmx-carbono)}
+.cab{margin:0 0 56px 25%}.cab .gfmx-apoio{margin-top:18px}
+h3{margin:56px 0 20px;font-size:1.375rem;font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.g{display:grid;gap:20px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.palco{display:grid;place-items:center;min-height:220px;padding:32px;border:1px solid var(--gfmx-linha);border-radius:20px;background:var(--gfmx-campo)}
+.osso{background:#ececec;color:#0a0a0a}
+.leg{margin:10px 0 0;color:var(--gfmx-cinza);font-size:.875rem;line-height:1.5}
+.cores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 12px}
+.cor i{display:block;height:88px;border-radius:12px;border:1px solid var(--gfmx-linha)}
+.cor b{display:block;margin-top:10px;font-weight:500;font-size:.9375rem;line-height:1.35}.cor span{display:block;color:var(--gfmx-cinza);font-size:.8125rem;line-height:1.45}
+table{width:100%;border-collapse:collapse;font-size:.9375rem;line-height:1.45}
+th{color:var(--gfmx-cinza);font-weight:500;font-size:.8125rem;text-align:left}
+th,td{padding:14px 16px 14px 0;border-bottom:1px solid var(--gfmx-linha);vertical-align:middle}
+.tabela{overflow-x:auto}.tabela table{min-width:620px}
+.esp{display:grid;grid-template-columns:56px 1fr;gap:10px 16px;align-items:center;font-size:.875rem}
+.esp i{display:block;height:16px;background:var(--gfmx-osso)}
+.raios{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.raios i{display:block;aspect-ratio:1;border:1px solid var(--gfmx-cinza);border-right:0;border-bottom:0}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.icones{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.icones div{display:grid;justify-items:center;gap:14px;padding:24px 8px 16px;border:1px solid var(--gfmx-linha);border-radius:12px;color:var(--gfmx-cinza);font-size:.8125rem;text-align:center;line-height:1.35}
+.icones svg{fill:none;stroke:var(--gfmx-osso)}
+.novo{color:var(--gfmx-cinza);font-size:.8125rem;font-weight:400;letter-spacing:0}
+.sim,.nao{padding:28px;border:1px solid var(--gfmx-linha);border-radius:20px;background:var(--gfmx-superficie)}
+.sim ul,.nao ul{margin:14px 0 0;padding:0;list-style:none;font-size:.9375rem;line-height:1.5}
+.sim li,.nao li{padding:10px 0;border-top:1px solid var(--gfmx-linha)}.nao li{color:var(--gfmx-cinza)}
+.pecas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 20px;align-items:start}
+.pecas img{display:block;width:100%;height:auto;border:1px solid var(--gfmx-linha)}
+.largas{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:32px}
+code{color:var(--gfmx-osso);font:inherit;font-weight:500;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--gfmx-linha);padding-block:40px;color:var(--gfmx-cinza);font-size:.875rem}
+@media screen and (max-width:860px){.capa{grid-template-columns:1fr;padding-block:56px 72px}.cab{margin-left:0;margin-bottom:40px}.g3,.g4,.pecas{grid-template-columns:repeat(2,minmax(0,1fr))}.cores,.icones{grid-template-columns:repeat(3,minmax(0,1fr))}.raios{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media screen and (max-width:560px){.g2,.g3,.g4,.largas{grid-template-columns:1fr}.cores,.icones{grid-template-columns:repeat(2,minmax(0,1fr))}#letras{grid-template-columns:repeat(2,minmax(0,1fr))}.gfmx-tile{min-height:220px}.palco{padding:24px 16px}}
+@media print{@page{size:1280px 1720px;margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}nav{display:none}section{padding-block:72px;break-before:page;border-top:0;min-height:1720px}footer{display:none}#acento{break-before:page}h3,.cab{break-after:avoid}.g>*,.pecas>*,.cor,tr,.palco,.icones div,.esp,.raios{break-inside:avoid}}
+</style>
+</head>
+<body class="gfmx">
+<header class="w capa">
+  <div>
+    <h1 class="gfmx-display">Design system da GFMX Labs.</h1>
+    <p class="gfmx-apoio">Logo, cores, tipografia, espaços, componentes e tom de voz do site, prontos para o marketing criar peças.</p>
+  </div>
+  <svg viewBox="-24 -24 248 248" role="img" aria-label="Construção do emblema: quatro letras em células de 72, margem de 14 e calha de 28" font-family="Outfit" font-size="7.5" fill="#8a8a8a">
+    <g fill="none" stroke="#ececec" stroke-width="16"><g transform="translate(14 14)"><circle cx="32" cy="28" r="20"/><path d="M52 28V44Q52 64 30 64H10"/></g><g transform="translate(114 14)"><path d="M26 64V24Q26 8 46 8H58M8 36H50"/></g><g transform="translate(14 114)"><path d="M8 64V30A14 14 0 0 1 36 30V64M36 30A14 14 0 0 1 64 30V64"/></g><g transform="translate(114 114)" stroke-width="18"><path d="M10 10L62 62M62 10L10 62"/></g></g>
+    <g fill="none" stroke="#8a8a8a" stroke-width=".6"><path d="M0 0H200V200H0zM14 -8V208M86 -8V208M114 -8V208M186 -8V208M-8 14H208M-8 86H208M-8 114H208M-8 186H208"/></g>
+    <g text-anchor="middle"><text x="50" y="-12">72</text><text x="100" y="-12">28</text><text x="150" y="-12">72</text><text x="7" y="-12">14</text><text x="193" y="-12">14</text></g>
+  </svg>
+</header>
+<nav aria-label="Seções"><div class="w"><a href="#logo">Logo</a><a href="#cores">Cores</a><a href="#tipografia">Tipografia</a><a href="#espacos">Espaços e geometria</a><a href="#botoes">Botões</a><a href="#componentes">Componentes</a><a href="#icones">Ícones</a><a href="#tom">Tom de voz</a><a href="#modelos">Modelos</a><a href="#arquivos">Arquivos</a></div></nav>
+
+<section id="logo"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Logo</h2><p class="gfmx-apoio">Quatro letras em grade de dois por dois, com traço único e cantos retos. A logo é reta; a interface em volta é arredondada.</p></div>
+  <div class="g g2">
+    <div><div class="palco"><img src="logo/svg/assinatura-osso.svg" alt="Assinatura GFMX Labs em osso" width="300"></div><p class="leg">Assinatura horizontal, para fundo escuro. <span class="novo">Nova</span></p></div>
+    <div><div class="palco osso"><img src="logo/svg/assinatura-preto.svg" alt="Assinatura GFMX Labs em preto" width="300"></div><p class="leg">Assinatura horizontal, para fundo claro. <span class="novo">Nova</span></p></div>
+    <div><div class="palco"><img src="logo/svg/emblema-osso-transparente.svg" alt="Emblema gfmx" width="112"></div><p class="leg">Emblema. Use quando o nome já aparece na peça ou no perfil.</p></div>
+    <div><div class="palco"><svg width="156" height="156" viewBox="-28 -28 256 256" role="img" aria-label="Área de proteção em volta do emblema"><rect x="-27" y="-27" width="254" height="254" fill="none" stroke="#8a8a8a" stroke-dasharray="5 5"/><image href="logo/svg/emblema-osso-transparente.svg" width="200" height="200"/></svg></div><p class="leg">Área de proteção: 14% do lado do emblema, a mesma medida da calha. <span class="novo">Nova</span></p></div>
+  </div>
+  <div class="g g2" style="margin-top:20px">
+    <div class="sim"><strong>Faça</strong><ul><li>Emblema com 24 px ou mais na tela e 8 mm ou mais no impresso</li><li>Assinatura com 120 px ou mais na tela e 30 mm ou mais no impresso</li><li>Só em osso sobre escuro ou preto sobre claro</li><li>No texto corrido, escreva GFMX Labs</li></ul></div>
+    <div class="nao"><strong>Não faça</strong><ul><li>Arredondar cantos, inclinar ou esticar</li><li>Pintar de laranja ou de verde</li><li>Aplicar sombra, brilho, contorno ou gradiente</li><li>Mudar a ordem ou a distância entre as letras</li></ul></div>
+  </div>
+</div></section>
+
+<section id="cores" class="alt"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Cores</h2><p class="gfmx-apoio">Neutros quase sem cor e um laranja que marca a conclusão. O tema escuro é o padrão da marca.</p></div>
+  <h3>Tema escuro</h3><div class="cores" data-cores="0"></div>
+  <h3>Transparentes</h3>
+  <p class="gfmx-apoio" style="font-size:1rem">No escuro, <code>linha</code> é osso a 8% e <code>linha-forte</code> é osso a 16%. No claro, são #171717 a 12% e a 30%.</p>
+  <h3 id="acento">Sinal, o acento</h3>
+  <div class="g g2"><div class="sim"><strong>Use em</strong><ul><li>Check final de um processo concluído</li><li>Ícone do aviso de sucesso</li><li>Mensagem de erro</li><li>No máximo dois pontos por peça</li></ul></div><div class="nao"><strong>Não use em</strong><ul><li>Fundos, botões, títulos e links</li><li>Texto ou ícone sobre osso: o contraste é de só 2,79:1</li><li>Tons derivados ou gradientes</li><li>Decoração sem função</li></ul></div></div>
+  <h3>Contraste</h3>
+  <div class="tabela"><table><thead><tr><th>Par</th><th>Exemplo</th><th>Razão</th><th>Uso</th></tr></thead><tbody id="contraste"></tbody></table></div>
+</div></section>
+
+<section data-tema="claro"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Tema claro</h2><p class="gfmx-apoio">O site muda com a preferência do sistema. Em peças, use o claro em documentos e impressos, ou o fundo osso para variar o feed.</p></div>
+  <div class="cores" data-cores="1"></div>
+  <div class="acoes" style="margin-top:48px"><span class="gfmx-botao">Iniciar um projeto <svg class="gfmx-icone" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span><span class="gfmx-botao gfmx-botao--secundario">Ver como trabalhamos</span><span class="gfmx-chip gfmx-chip--categoria">OaaS</span><span class="gfmx-chip gfmx-chip--disponivel">Disponível</span></div>
+</div></section>
+
+<section id="tipografia"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Tipografia</h2><p class="gfmx-apoio">Outfit em tudo. Quanto maior o texto, mais fechado o espaço entre as letras.</p></div>
+  <div class="tabela"><table><thead><tr><th>Estilo</th><th>Site, do celular ao desktop</th><th>Peça de 1080 px</th><th>Peso</th><th>Entre letras</th><th>Entrelinha</th></tr></thead><tbody>
+    <tr><td style="font-size:3.5rem;font-weight:700;letter-spacing:-.045em;line-height:1">Display</td><td>40 a 104 px</td><td>132 px</td><td>700</td><td>−4,5%</td><td>0,96</td></tr>
+    <tr><td style="font-size:2.75rem;font-weight:600;letter-spacing:-.03em;line-height:1.04">Seção</td><td>32 a 56 px</td><td>96 px</td><td>600</td><td>−3%</td><td>1,04</td></tr>
+    <tr><td style="font-size:2.125rem;font-weight:600;letter-spacing:-.025em;line-height:1.1">Grupo</td><td>28 a 40 px</td><td>64 px</td><td>600</td><td>−2,5%</td><td>1,1</td></tr>
+    <tr><td style="font-size:1.625rem;font-weight:600;letter-spacing:-.02em">Card</td><td>22 a 28 px</td><td>48 px</td><td>600</td><td>−2%</td><td>1,15</td></tr>
+    <tr><td style="font-size:1.25rem">Apoio</td><td>18 a 22 px</td><td>40 px</td><td>400</td><td>0</td><td>1,5</td></tr>
+    <tr><td style="font-size:1.0625rem">Corpo</td><td>17 px</td><td>34 px</td><td>400</td><td>0</td><td>1,6</td></tr>
+    <tr><td style="font-size:.875rem;font-weight:500">Interface</td><td>14 px</td><td>28 px</td><td>500</td><td>0</td><td>1,43</td></tr>
+    <tr><td><p class="gfmx-rotulo">Rótulo</p></td><td>12 px</td><td>Não usar</td><td>500</td><td>+14%</td><td>1,2</td></tr>
+  </tbody></table></div>
+  <p class="leg">A coluna de peças é nova. O display pode chegar a 190 px quando o título ocupa a peça inteira. Nenhum texto fica abaixo de 26 px em uma arte de 1080 px.</p>
+  <h3>Regra do Resultado</h3>
+  <div class="palco" style="place-items:center start;padding:clamp(28px,5vw,64px)"><p class="gfmx-display" style="font-size:clamp(2rem,1rem + 4.4vw,4.5rem)"><span class="gfmx-antes">Não compre mais uma ferramenta.</span> Contrate o resultado.</p></div>
+  <p class="leg">Em títulos de duas partes, a ferramenta ou o problema vem antes, em <code>cinza</code>. O resultado fecha, em <code>osso</code>. Uma vez por peça.</p>
+</div></section>
+
+<section id="espacos" class="alt"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Espaços e geometria</h2><p class="gfmx-apoio">O vazio é parte da composição. Antes de preencher um espaço, aumente o título.</p></div>
+  <div class="g g2" style="gap:56px">
+    <div><h3 style="margin-top:0">Espaços</h3><div class="esp" id="esp"></div><p class="leg">Em px. Entre seções do site: de 96 a 176.</p></div>
+    <div><h3 style="margin-top:0">Grade</h3>
+      <svg viewBox="0 0 480 270" width="100%" role="img" aria-label="Grade de 12 colunas; os títulos começam na coluna 4"><rect width="480" height="270" rx="12" fill="#0a0a0a"/><g id="colunas" fill="#1c1c1c"></g><g fill="#8a8a8a"><rect x="135" y="40" width="190" height="16"/><rect x="135" y="84" width="230" height="6"/><rect x="135" y="98" width="200" height="6"/></g><rect x="135" y="62" width="150" height="16" fill="#ececec"/><g fill="#161616" stroke="#ececec" stroke-opacity=".3"><rect x="24" y="142" width="136" height="100" rx="8"/><rect x="172" y="142" width="136" height="100" rx="8"/><rect x="320" y="142" width="136" height="100" rx="8"/></g></svg>
+      <p class="leg">12 colunas em 1120 px, com calha de 24. Títulos de seção começam na coluna 4 e os cards ocupam a largura toda. No celular, 4 colunas com calha de 16. Só a abertura do site é centralizada.</p>
+      <h3>Fator 2 <span class="novo">Novo</span></h3><p class="gfmx-pequeno">Para levar um componente do site a uma arte de 1080 px, multiplique tudo por 2: o botão de 52 vira 104 e o raio de 20 vira 40. A margem da arte é 80.</p></div>
+  </div>
+  <h3>Raios</h3>
+  <div class="raios" id="raios"></div>
+  <h3>Letra ampliada <span class="novo">Novo</span></h3>
+  <div class="g g4" id="letras"></div>
+  <p class="leg">Uma letra da logo, ampliada e cortada pela borda, é o único recurso gráfico da marca. Use uma por peça, um tom acima do fundo, sem girar.</p>
+</div></section>
+
+<section id="botoes"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Botões</h2><p class="gfmx-apoio">Um primário por peça ou por bloco. O secundário acompanha e nunca aparece sozinho em um anúncio.</p></div>
+  <div class="tabela"><table><thead><tr><th>Estado</th><th>Primário</th><th>Secundário</th><th>O que muda</th></tr></thead><tbody id="estados"></tbody></table></div>
+  <div class="g g3" style="margin-top:48px">
+    <div><div class="palco"><span class="gfmx-botao">Iniciar um projeto <svg class="gfmx-icone" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div><p class="leg">Padrão: altura 52, lateral 24, texto 14 em peso 500, ícone 16, distância 12.</p></div>
+    <div><div class="palco"><span class="gfmx-botao gfmx-botao--pequeno">Falar com a gente <svg class="gfmx-icone" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div><p class="leg">Pequeno: altura 44, lateral 16. É o menor alvo de toque permitido.</p></div>
+    <div><div class="palco osso" data-tema="claro"><span class="gfmx-botao">Chamar no WhatsApp <svg class="gfmx-icone" viewBox="0 0 16 16"><path d="M4 12l8-8M4 4h8v8"/></svg></span></div><p class="leg">Sobre fundo claro as cores se invertem. A seta diagonal indica saída do site.</p></div>
+  </div>
+  <p class="leg">Texto: verbo no infinitivo e objeto, até quatro palavras, sem ponto. Só desenhe botão em peças clicáveis, como anúncios. No feed, escreva gfmx.dev.</p>
+</div></section>
+
+<section id="componentes" class="alt"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Componentes</h2><p class="gfmx-apoio">Superfícies planas, borda fina e raio de 20. Cards não têm sombra.</p></div>
+  <div class="g g3">
+    <article class="gfmx-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 5h14v14H5zM29 5h14v14H29zM5 29h14v14H5zM29 29h14v14H29z"/></svg><div><h4 class="gfmx-card-titulo">Painéis</h4><p class="gfmx-pequeno" style="margin-top:10px">Toda a operação em uma única tela.</p></div></article>
+    <article class="gfmx-card"><span class="gfmx-chip gfmx-chip--disponivel">Disponível</span><h4 class="gfmx-card-titulo" style="margin-top:18px">Visão Corban</h4><p style="margin:10px 0 0;font-size:.9375rem;font-weight:500">Gestão para correspondentes bancários</p><p class="gfmx-pequeno" style="margin-top:10px">Clientes, propostas e contratos em um só lugar.</p></article>
+    <article class="gfmx-destaque"><h4 class="gfmx-grupo">Sem peso técnico</h4><p style="line-height:1.5">Você foca no negócio; o software cuida do resto.</p></article>
+  </div>
+  <p class="leg">Tile de serviço, card de produto e tile de destaque. Um destaque por peça.</p>
+  <div class="g g2" style="margin-top:36px">
+    <div><h3 style="margin-top:0">Chips</h3><div class="acoes"><span class="gfmx-chip gfmx-chip--categoria">OaaS</span><span class="gfmx-chip gfmx-chip--categoria">SaaS</span><span class="gfmx-chip">Cobrador</span><span class="gfmx-chip gfmx-chip--disponivel">Disponível</span><span class="gfmx-chip gfmx-chip--andamento">Em desenvolvimento</span></div><p class="leg">Categoria, papel e status. O status é obrigatório ao mostrar um produto.</p>
+    <h3>Aviso e link</h3><div class="acoes" style="gap:24px"><span class="gfmx-aviso"><svg class="gfmx-icone" viewBox="0 0 16 16"><path d="M3.5 8l3 3 6-6"/></svg>Mensagem enviada.</span><a class="gfmx-link" href="#componentes">Aviso de Privacidade</a></div></div>
+    <div><h3 style="margin-top:0">Campos</h3><div class="g"><label class="gfmx-campo">Nome<input id="f-nome" placeholder="Seu nome"></label><label class="gfmx-campo">E-mail<input id="f-email" value="ana@empresa" aria-invalid="true"><span class="gfmx-erro">Este e-mail parece inválido. Confira, por favor.</span></label></div></div>
+  </div>
+</div></section>
+
+<section id="icones"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Ícones</h2><p class="gfmx-apoio">Mesma lógica da logo: traço único, pontas retas e cantos em quina. Sem preenchimento e sem ícones de biblioteca.</p></div>
+  <h3>Serviços</h3><div class="icones" data-icones="48"></div><p class="leg">Caixa de 48, traço de 3,5. Tamanho mínimo: 40 px.</p>
+  <h3>Interface</h3><div class="icones" data-icones="16"></div><p class="leg">Caixa de 16, traço de 1,5. Um asterisco marca os ícones novos.</p>
+</div></section>
+
+<section id="tom" class="alt"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Tom de voz</h2><p class="gfmx-apoio">Calmo, preciso e direto. O resultado abre a conversa e o mecanismo explica depois.</p></div>
+  <div class="tabela"><table><thead><tr><th>Princípio</th><th>Escreva</th><th>Não escreva</th></tr></thead><tbody>
+    <tr><td>Resultado primeiro</td><td>Cobrança executada de ponta a ponta.</td><td style="color:var(--gfmx-cinza)">Uma solução inovadora de automação de cobranças com IA.</td></tr>
+    <tr><td>Preciso</td><td>Emite, lembra e acompanha cada pagamento.</td><td style="color:var(--gfmx-cinza)">Potencializa a gestão financeira.</td></tr>
+    <tr><td>Calmo</td><td>A conversa inicial é sem custo.</td><td style="color:var(--gfmx-cinza)">Últimas vagas! Fale AGORA!</td></tr>
+    <tr><td>Sem ruído</td><td>Toda a operação em uma única tela.</td><td style="color:var(--gfmx-cinza)">Um painel completo, robusto e moderno.</td></tr>
+  </tbody></table></div>
+  <div class="g g2" style="margin-top:40px">
+    <div class="sim"><strong>Use</strong><ul><li>resultado, processo, fluxo, operação</li><li>software, sistema, painel, site</li><li>você, sua equipe, sua empresa</li><li>Cobrador, Agendador</li></ul></div>
+    <div class="nao"><strong>Evite</strong><ul><li>transformação digital, sinergia, solução completa</li><li>plataforma revolucionária, ecossistema, hub</li><li>o usuário, o cliente final</li><li>agente de IA, funcionário digital, copiloto</li></ul></div>
+  </div>
+  <p class="leg">Títulos levam ponto final; botões, não. Números, clientes e depoimentos só com prova. O guia completo, com o tom por canal, está em <code>tom-de-voz.md</code>.</p>
+</div></section>
+
+<section id="modelos"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Modelos</h2><p class="gfmx-apoio">Dez pontos de partida em SVG, com texto editável no Figma depois de instalar a Outfit. Todos são novos.</p></div>
+  <div class="pecas" id="feed"></div><div class="pecas largas" id="largas"></div>
+</div></section>
+
+<section id="arquivos" class="alt"><div class="w">
+  <div class="cab"><h2 class="gfmx-secao">Arquivos</h2><p class="gfmx-apoio">Instale a fonte antes de abrir os modelos.</p></div>
+  <div class="tabela"><table><thead><tr><th>Pasta</th><th>Conteúdo</th></tr></thead><tbody>
+    <tr><td><code>fontes/</code></td><td>Outfit variável em TTF, versão web e licença aberta OFL</td></tr>
+    <tr><td><code>logo/</code></td><td>Emblema e assinatura em SVG e PNG; letras avulsas em SVG</td></tr>
+    <tr><td><code>icones/</code></td><td>19 ícones em SVG</td></tr>
+    <tr><td><code>componentes/</code></td><td>Botões e chips em SVG e PNG transparente; todos os componentes em CSS</td></tr>
+    <tr><td><code>modelos/</code></td><td>Feed, story, anúncio e slides em SVG, com prévia em PNG</td></tr>
+    <tr><td><code>tokens/</code></td><td>CSS para código, JSON para Figma e ASE para Adobe</td></tr>
+  </tbody></table></div>
+  <p class="leg">As cores são RGB. Antes de imprimir, faça prova com a gráfica: o laranja perde brilho em CMYK.</p>
+</div></section>
+<footer><div class="w">GFMX Labs · Design system 1.0 · dezembro de 2026</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const cores=[['void','#0a0a0a','#ffffff','Fundo principal'],['carbono','#141414','#f7f7f7','Fundo alternado'],['superficie','#161616','#fafafa','Cards e tiles'],['superficie-2','#1c1c1c','#efefef','Chips e avisos'],['campo','#0f0f0f','#ffffff','Campos'],['grafite','#262626','#d8d8d8','Divisória forte'],['cinza','#8a8a8a','#565656','Texto secundário'],['osso','#ececec','#171717','Texto e botão'],['sinal','#ff4f00','#a83b13','Conclusão e erro'],['disponivel','#61db9b','#126b43','Status Disponível'],['destaque-superficie','#ececec','#ededed','Tile de destaque'],['destaque-titulo','#0a0a0a','#0a0a0a','Título no destaque'],['destaque-texto','#3a3a3a','#3a3a3a','Texto no destaque'],['destaque-cinza','#6b6b6b','#6b6b6b','Título sobre osso (nova)']];
+$$('[data-cores]').forEach(e=>{const m=+e.dataset.cores;e.innerHTML=cores.map(c=>`<div class="cor"><i style="background:${c[1+m]}"></i><b>${c[0]}</b><span>${c[1+m].toUpperCase()}<br>${[1,3,5].map(i=>parseInt(c[1+m].slice(i,i+2),16)).join(' ')}</span><span>${c[3]}</span></div>`).join('')});
+$('#contraste').innerHTML=[['osso sobre void','#ececec','#0a0a0a','16,76:1','Qualquer texto'],['cinza sobre void','#8a8a8a','#0a0a0a','5,73:1','Qualquer texto'],['cinza sobre superficie','#8a8a8a','#161616','5,24:1','Qualquer texto'],['sinal sobre void','#ff4f00','#0a0a0a','6,01:1','Erro e check'],['destaque-texto sobre osso','#3a3a3a','#ececec','9,63:1','Qualquer texto'],['destaque-cinza sobre osso','#6b6b6b','#ececec','4,51:1','Só títulos'],['sinal sobre osso','#ff4f00','#ececec','2,79:1','Proibido']].map(c=>`<tr><td>${c[0]}</td><td><span style="display:inline-block;padding:8px 16px;border-radius:8px;background:${c[2]};color:${c[1]};font-weight:500">Resultado</span></td><td>${c[3]}</td><td>${c[4]}</td></tr>`).join('');
+$('#esp').innerHTML=[4,8,12,16,20,24,32,40,56,80,96,176].map(n=>`<span>${n}</span><i style="width:${n}px"></i>`).join('');
+$('#colunas').innerHTML=Array.from({length:12},(_,i)=>`<rect x="${24+i*37}" width="25" height="270" opacity=".6"/>`).join('');
+$('#raios').innerHTML=[[8,'Quadros pequenos'],[12,'Campos'],[16,'Palco de demonstração'],[20,'Cards e tiles'],[24,'Menu no celular'],[999,'Botões e chips']].map(([r,t])=>`<div><i style="border-top-left-radius:${r>99?'100%':r+'px'}"></i><p class="leg"><code>${r>99?'Pílula':r}</code><br>${t}</p></div>`).join('');
+const L={g:'<circle cx="32" cy="28" r="20"/><path d="M52 28V44Q52 64 30 64H10"/>',f:'<path d="M26 64V24Q26 8 46 8H58M8 36H50"/>',m:'<path d="M8 64V30A14 14 0 0 1 36 30V64M36 30A14 14 0 0 1 64 30V64"/>',x:'<path d="M10 10L62 62M62 10L10 62" stroke-width="18"/>'};
+$('#letras').innerHTML=Object.entries(L).map(([k,d])=>`<svg viewBox="0 0 60 60" role="img" aria-label="Letra ${k} ampliada"><rect width="60" height="60" fill="#0a0a0a"/><g transform="translate(8 10) scale(.95)" fill="none" stroke="#262626" stroke-width="16">${d}</g></svg>`).join('');
+const seta='<svg class="gfmx-icone" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
+$('#estados').innerHTML=[['Padrão','','','Osso cheio; contorno de 16%'],['Hover','e-hover','','Primário escurece 14%; contorno vira cinza'],['Foco','e-foco','','Anel osso de 2 px, a 3 px do botão'],['Pressionado','e-pressionado','','Escala de 98% em 100 ms'],['Desativado','','disabled','Opacidade de 60%']].map(([n,c,d,t])=>`<tr><td>${n}</td><td><button class="gfmx-botao ${c}" ${d}>Iniciar um projeto ${seta}</button></td><td><button class="gfmx-botao gfmx-botao--secundario ${c}" ${d}>Ver como trabalhamos</button></td><td>${t}</td></tr>`).join('');
+const I={48:[['Sites','M5 7h38v34H5zM5 17h38'],['Painéis','M5 5h14v14H5zM29 5h14v14H29zM5 29h14v14H5zM29 29h14v14H29z'],['Sistemas','M6 19h10v10H6zM32 6h10v10H32zM32 32h10v10H32zM16 24h8V11h8M24 24v13h8'],['Sem peso técnico','M23 8H8v32h32V25M22 26 40 8M26 8h14v14'],['Cobrança *','M8 5h32v38H8zM16 16h16M16 24h16M16 32h8'],['Agenda *','M5 10h38v33H5zM5 20h38M15 4v11M33 4v11'],['Conversa *','M5 7h38v26H22L12 42V33H5z'],['Resultado *','M43 24A19 19 0 1 1 24 5M15 22l9 9L43 10'],['Processo *','M5 18h12v12H5zM31 18h12v12H31zM17 24h14'],['Tempo *','M24 5A19 19 0 0 1 24 43A19 19 0 0 1 24 5M24 13v12h9']],16:[['Avançar','M3 8h10M9 4l4 4-4 4'],['Voltar ao topo','M8 13V3M4 7l4-4 4 4'],['Link externo','M4 12l8-8M4 4h8v8'],['Concluído','M3.5 8l3 3 6-6'],['Voltar *','M13 8H3M7 4L3 8l4 4'],['Baixar *','M8 3v10M4 9l4 4 4-4'],['Fechar *','M4 4l8 8M12 4l-8 8'],['Adicionar *','M8 3v10M3 8h10'],['Alerta *','M8 2.5v7M8 11.5v2']]};
+$$('[data-icones]').forEach(e=>{const k=e.dataset.icones;e.innerHTML=I[k].map(([n,d])=>`<div><svg viewBox="0 0 ${k} ${k}" width="${k==48?48:24}" height="${k==48?48:24}" stroke-width="${k==48?3.5:1.5}" aria-hidden="true"><path d="${d}"/></svg>${n}</div>`).join('')});
+const P=(l)=>l.map(([f,w,h,t])=>`<div><img src="modelos/png/${f}.png" width="${w}" height="${h}" alt="Modelo ${f}"><p class="leg"><code>${f}</code><br>${w} × ${h}. ${t}</p></div>`).join('');
+$('#feed').innerHTML=P([['feed-01-tese',1080,1350,'Tese da marca, só tipografia.'],['feed-02-comparativo',1080,1350,'Duas opções; o destaque vai para a segunda.'],['feed-03-produto',1080,1350,'Produto em ação, com papel e status.'],['feed-04-claro',1080,1350,'Fundo osso, para variar o feed.'],['feed-05-geometria',1080,1350,'Letra ampliada e frase curta.'],['feed-06-contato',1080,1350,'Fechamento de carrossel.'],['story-01-chamada',1080,1920,'250 px livres no topo e 340 na base.']]);
+$('#largas').innerHTML=P([['anuncio-01-horizontal',1200,630,'Anúncio ou prévia de link.'],['slide-01-capa',1920,1080,'Capa de apresentação.'],['slide-02-conteudo',1920,1080,'Título na coluna 4 e três cards.']]);
+}
+</script>
+</body>
+</html>

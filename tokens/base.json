@@ -1,0 +1,248 @@
+{
+  "espaco": {
+    "$type": "dimension",
+    "1": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
+    },
+    "2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "3": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    },
+    "4": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "5": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "6": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "8": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      }
+    },
+    "10": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      }
+    },
+    "14": {
+      "$value": {
+        "value": 56,
+        "unit": "px"
+      }
+    },
+    "20": {
+      "$value": {
+        "value": 80,
+        "unit": "px"
+      }
+    },
+    "24": {
+      "$value": {
+        "value": 96,
+        "unit": "px"
+      }
+    },
+    "44": {
+      "$value": {
+        "value": 176,
+        "unit": "px"
+      }
+    }
+  },
+  "raio": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    },
+    "lg": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "xl": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "2xl": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "pilula": {
+      "$value": {
+        "value": 999,
+        "unit": "px"
+      }
+    }
+  },
+  "fonte": {
+    "familia": {
+      "$type": "fontFamily",
+      "$value": "Outfit"
+    }
+  },
+  "peso": {
+    "$type": "fontWeight",
+    "texto": {
+      "$value": 400
+    },
+    "interface": {
+      "$value": 500
+    },
+    "titulo": {
+      "$value": 600
+    },
+    "display": {
+      "$value": 700
+    }
+  },
+  "peca-1080": {
+    "$type": "dimension",
+    "display": {
+      "$value": {
+        "value": 132,
+        "unit": "px"
+      }
+    },
+    "titulo": {
+      "$value": {
+        "value": 96,
+        "unit": "px"
+      }
+    },
+    "grupo": {
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      }
+    },
+    "card": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      }
+    },
+    "apoio": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      }
+    },
+    "corpo": {
+      "$value": {
+        "value": 34,
+        "unit": "px"
+      }
+    },
+    "interface": {
+      "$value": {
+        "value": 28,
+        "unit": "px"
+      }
+    }
+  },
+  "tempo": {
+    "$type": "duration",
+    "pressionar": {
+      "$value": {
+        "value": 100,
+        "unit": "ms"
+      }
+    },
+    "hover": {
+      "$value": {
+        "value": 180,
+        "unit": "ms"
+      }
+    },
+    "micro": {
+      "$value": {
+        "value": 240,
+        "unit": "ms"
+      }
+    },
+    "interface": {
+      "$value": {
+        "value": 320,
+        "unit": "ms"
+      }
+    },
+    "transicao": {
+      "$value": {
+        "value": 560,
+        "unit": "ms"
+      }
+    },
+    "revelar": {
+      "$value": {
+        "value": 720,
+        "unit": "ms"
+      }
+    }
+  },
+  "curva": {
+    "$type": "cubicBezier",
+    "saida": {
+      "$value": [
+        0.22,
+        1,
+        0.36,
+        1
+      ]
+    },
+    "saida-longa": {
+      "$value": [
+        0.16,
+        1,
+        0.3,
+        1
+      ]
+    },
+    "entrada-saida": {
+      "$value": [
+        0.65,
+        0,
+        0.35,
+        1
+      ]
+    }
+  }
+}

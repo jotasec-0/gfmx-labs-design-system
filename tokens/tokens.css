@@ -1,0 +1,112 @@
+/* Gerado por _fonte/gerar.py. Edite lá. */
+@font-face {
+  font-family: "Outfit";
+  src: url("../fontes/outfit-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --gfmx-espaco-1: 4px;
+  --gfmx-espaco-2: 8px;
+  --gfmx-espaco-3: 12px;
+  --gfmx-espaco-4: 16px;
+  --gfmx-espaco-5: 20px;
+  --gfmx-espaco-6: 24px;
+  --gfmx-espaco-8: 32px;
+  --gfmx-espaco-10: 40px;
+  --gfmx-espaco-14: 56px;
+  --gfmx-espaco-20: 80px;
+  --gfmx-espaco-24: 96px;
+  --gfmx-espaco-44: 176px;
+  --gfmx-espaco-secao: clamp(6rem, 4rem + 8vw, 11rem);
+  --gfmx-container: 1120px;
+  --gfmx-raio-sm: 8px;
+  --gfmx-raio-md: 12px;
+  --gfmx-raio-lg: 16px;
+  --gfmx-raio-xl: 20px;
+  --gfmx-raio-2xl: 24px;
+  --gfmx-raio-pilula: 999px;
+  --gfmx-fonte: "Outfit", ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif;
+  --gfmx-display-tamanho: clamp(2.5rem, 1rem + 6vw, 6.5rem);
+  --gfmx-display-peso: 700;
+  --gfmx-display-tracking: -0.045em;
+  --gfmx-display-entrelinha: 0.96;
+  --gfmx-secao-tamanho: clamp(2rem, 1.35rem + 2.4vw, 3.5rem);
+  --gfmx-secao-peso: 600;
+  --gfmx-secao-tracking: -0.03em;
+  --gfmx-secao-entrelinha: 1.04;
+  --gfmx-grupo-tamanho: clamp(1.75rem, 1.2rem + 1.5vw, 2.5rem);
+  --gfmx-grupo-peso: 600;
+  --gfmx-grupo-tracking: -0.025em;
+  --gfmx-grupo-entrelinha: 1.1;
+  --gfmx-card-tamanho: clamp(1.375rem, 1.2rem + .6vw, 1.75rem);
+  --gfmx-card-peso: 600;
+  --gfmx-card-tracking: -0.02em;
+  --gfmx-card-entrelinha: 1.15;
+  --gfmx-apoio-tamanho: clamp(1.125rem, 1rem + .55vw, 1.375rem);
+  --gfmx-apoio-peso: 400;
+  --gfmx-apoio-tracking: 0em;
+  --gfmx-apoio-entrelinha: 1.5;
+  --gfmx-corpo-tamanho: 1.0625rem;
+  --gfmx-corpo-peso: 400;
+  --gfmx-corpo-tracking: 0em;
+  --gfmx-corpo-entrelinha: 1.6;
+  --gfmx-pequeno-tamanho: .9375rem;
+  --gfmx-pequeno-peso: 400;
+  --gfmx-pequeno-tracking: 0em;
+  --gfmx-pequeno-entrelinha: 1.55;
+  --gfmx-interface-tamanho: .875rem;
+  --gfmx-interface-peso: 500;
+  --gfmx-interface-tracking: 0em;
+  --gfmx-interface-entrelinha: 1.43;
+  --gfmx-rotulo-tamanho: .75rem;
+  --gfmx-rotulo-peso: 500;
+  --gfmx-rotulo-tracking: 0.14em;
+  --gfmx-rotulo-entrelinha: 1.2;
+  --gfmx-tempo-pressionar: 100ms;
+  --gfmx-tempo-hover: 180ms;
+  --gfmx-tempo-micro: 240ms;
+  --gfmx-tempo-interface: 320ms;
+  --gfmx-tempo-transicao: 560ms;
+  --gfmx-tempo-revelar: 720ms;
+  --gfmx-curva-saida: cubic-bezier(0.22, 1, 0.36, 1);
+  --gfmx-curva-saida-longa: cubic-bezier(0.16, 1, 0.3, 1);
+  --gfmx-curva-entrada-saida: cubic-bezier(0.65, 0, 0.35, 1);
+}
+/* Tema escuro é o padrão da marca. */
+:root, [data-tema="escuro"] {
+  --gfmx-void: #0a0a0a;
+  --gfmx-carbono: #141414;
+  --gfmx-superficie: #161616;
+  --gfmx-superficie-2: #1c1c1c;
+  --gfmx-campo: #0f0f0f;
+  --gfmx-grafite: #262626;
+  --gfmx-linha: #ececec14;
+  --gfmx-linha-forte: #ececec29;
+  --gfmx-cinza: #8a8a8a;
+  --gfmx-osso: #ececec;
+  --gfmx-destaque-superficie: #ececec;
+  --gfmx-destaque-titulo: #0a0a0a;
+  --gfmx-destaque-texto: #3a3a3a;
+  --gfmx-destaque-cinza: #6b6b6b;
+  --gfmx-sinal: #ff4f00;
+  --gfmx-disponivel: #61db9b;
+}
+[data-tema="claro"] {
+  --gfmx-void: #ffffff;
+  --gfmx-carbono: #f7f7f7;
+  --gfmx-superficie: #fafafa;
+  --gfmx-superficie-2: #efefef;
+  --gfmx-campo: #ffffff;
+  --gfmx-grafite: #d8d8d8;
+  --gfmx-linha: #1717171f;
+  --gfmx-linha-forte: #1717174d;
+  --gfmx-cinza: #565656;
+  --gfmx-osso: #171717;
+  --gfmx-destaque-superficie: #ededed;
+  --gfmx-destaque-titulo: #0a0a0a;
+  --gfmx-destaque-texto: #3a3a3a;
+  --gfmx-destaque-cinza: #6b6b6b;
+  --gfmx-sinal: #a83b13;
+  --gfmx-disponivel: #126b43;
+}

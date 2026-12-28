@@ -1,0 +1,64 @@
+/* Componentes da GFMX Labs em CSS puro. Carregue antes: ../tokens/tokens.css
+   As classes .e-hover, .e-foco e .e-pressionado existem só para mostrar estados em layouts estáticos. */
+.gfmx { background: var(--gfmx-void); color: var(--gfmx-osso); font: 400 var(--gfmx-corpo-tamanho)/1.6 var(--gfmx-fonte); font-synthesis: none; -webkit-font-smoothing: antialiased; }
+.gfmx *, .gfmx *::before { box-sizing: border-box; }
+
+/* Texto */
+.gfmx-display, .gfmx-secao, .gfmx-grupo, .gfmx-card-titulo { margin: 0; text-wrap: balance; }
+.gfmx-display { font-size: var(--gfmx-display-tamanho); font-weight: 700; letter-spacing: -.045em; line-height: .96; }
+.gfmx-secao { font-size: var(--gfmx-secao-tamanho); font-weight: 600; letter-spacing: -.03em; line-height: 1.04; }
+.gfmx-grupo { font-size: var(--gfmx-grupo-tamanho); font-weight: 600; letter-spacing: -.025em; line-height: 1.1; }
+.gfmx-card-titulo { font-size: var(--gfmx-card-tamanho); font-weight: 600; letter-spacing: -.02em; line-height: 1.15; }
+.gfmx-apoio { margin: 0; max-width: 60ch; color: var(--gfmx-cinza); font-size: var(--gfmx-apoio-tamanho); line-height: 1.5; text-wrap: pretty; }
+.gfmx-pequeno { margin: 0; color: var(--gfmx-cinza); font-size: var(--gfmx-pequeno-tamanho); line-height: 1.55; }
+.gfmx-rotulo { margin: 0; color: var(--gfmx-cinza); font-size: .75rem; font-weight: 500; letter-spacing: .14em; line-height: 1.2; text-transform: uppercase; }
+.gfmx-antes { color: var(--gfmx-cinza); } /* Regra do Resultado: primeira parte do título */
+
+/* Botões */
+.gfmx-botao {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  min-height: 52px; padding: 0 24px; border: 1px solid var(--gfmx-osso); border-radius: var(--gfmx-raio-pilula);
+  background: var(--gfmx-osso); color: var(--gfmx-void);
+  font: 500 .875rem/1.43 var(--gfmx-fonte); text-decoration: none; white-space: nowrap; cursor: pointer; user-select: none;
+  transition: transform var(--gfmx-tempo-pressionar), background-color var(--gfmx-tempo-hover), border-color var(--gfmx-tempo-hover);
+}
+.gfmx-botao--secundario { border-color: var(--gfmx-linha-forte); background: transparent; color: var(--gfmx-osso); }
+.gfmx-botao--pequeno { min-height: 44px; padding: 0 16px; }
+.gfmx-botao.e-hover { background: color-mix(in srgb, var(--gfmx-osso) 86%, var(--gfmx-void)); border-color: color-mix(in srgb, var(--gfmx-osso) 86%, var(--gfmx-void)); }
+.gfmx-botao--secundario.e-hover { background: transparent; border-color: var(--gfmx-cinza); }
+@media (hover: hover) {
+  .gfmx-botao:hover:not(:disabled) { background: color-mix(in srgb, var(--gfmx-osso) 86%, var(--gfmx-void)); border-color: color-mix(in srgb, var(--gfmx-osso) 86%, var(--gfmx-void)); }
+  .gfmx-botao--secundario:hover:not(:disabled) { background: transparent; border-color: var(--gfmx-cinza); }
+}
+.gfmx-botao:active:not(:disabled), .gfmx-botao.e-pressionado { transform: scale(.98); }
+.gfmx-botao:disabled { opacity: .6; cursor: not-allowed; }
+.gfmx-icone { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.gfmx-link { color: var(--gfmx-osso); text-decoration: underline; text-decoration-color: var(--gfmx-linha-forte); text-underline-offset: 4px; }
+.gfmx-link:hover { text-decoration-color: currentColor; }
+.gfmx :focus-visible, .gfmx .e-foco { outline: 2px solid var(--gfmx-osso); outline-offset: 3px; }
+
+/* Chips */
+.gfmx-chip { display: inline-flex; align-items: center; gap: 8px; width: fit-content; min-height: 26px; padding: 0 .6rem; border: 1px solid var(--gfmx-linha); border-radius: var(--gfmx-raio-pilula); color: var(--gfmx-cinza); font-size: .8125rem; line-height: 1.25; white-space: nowrap; }
+.gfmx-chip--categoria { min-height: 28px; padding: 0 .75rem; background: var(--gfmx-superficie-2); color: var(--gfmx-osso); font-weight: 600; }
+.gfmx-chip--andamento::before, .gfmx-chip--disponivel::before { content: ""; width: 6px; height: 6px; border: 1.5px solid currentColor; border-radius: 50%; }
+.gfmx-chip--disponivel { color: var(--gfmx-disponivel); }
+.gfmx-chip--disponivel::before { background: currentColor; }
+
+/* Superfícies */
+.gfmx-tile, .gfmx-card { border: 1px solid var(--gfmx-linha); border-radius: var(--gfmx-raio-xl); background: var(--gfmx-superficie); padding: clamp(1.5rem, 3vw, 2rem); }
+.gfmx-tile { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 320px; }
+.gfmx-tile svg { width: 48px; height: 48px; fill: none; stroke: currentColor; stroke-width: 3.5; }
+.gfmx-destaque { border-radius: var(--gfmx-raio-xl); background: var(--gfmx-destaque-superficie); color: var(--gfmx-destaque-titulo); padding: clamp(1.5rem, 4.5vw, 3.5rem); }
+.gfmx-destaque p { color: var(--gfmx-destaque-texto); }
+
+/* Formulário */
+.gfmx-campo { display: grid; gap: 8px; color: var(--gfmx-cinza); font-size: .8125rem; font-weight: 500; }
+.gfmx-campo input, .gfmx-campo textarea { width: 100%; min-height: 52px; padding: 12px 16px; border: 1px solid var(--gfmx-linha-forte); border-radius: var(--gfmx-raio-md); background: var(--gfmx-campo); color: var(--gfmx-osso); font: 400 1rem/1.6 var(--gfmx-fonte); }
+.gfmx-campo ::placeholder { color: var(--gfmx-cinza); opacity: 1; }
+.gfmx-campo input:focus, .gfmx-campo textarea:focus { outline: 0; border-color: var(--gfmx-osso); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gfmx-osso) 12%, transparent); }
+.gfmx-campo [aria-invalid="true"] { border-color: var(--gfmx-sinal); }
+.gfmx-erro { color: var(--gfmx-sinal); font-weight: 400; }
+.gfmx-aviso { display: inline-flex; align-items: center; gap: .6rem; padding: .8rem 1.1rem; border: 1px solid var(--gfmx-linha-forte); border-radius: 14px; background: var(--gfmx-superficie-2); font-size: .9375rem; }
+.gfmx-aviso svg { color: var(--gfmx-sinal); }
+
+@media (prefers-reduced-motion: reduce) { .gfmx-botao { transition: none; } .gfmx-botao:active:not(:disabled) { transform: none; } }

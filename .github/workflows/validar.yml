@@ -1,0 +1,18 @@
+name: Validar design system
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validar:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Executar validador do design system
+        shell: pwsh
+        run: ./scripts/validar-design-system.ps1

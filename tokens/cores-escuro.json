@@ -1,0 +1,69 @@
+{
+  "cor": {
+    "$type": "color",
+    "void": {
+      "$value": "#0a0a0a",
+      "$description": "Fundo principal"
+    },
+    "carbono": {
+      "$value": "#141414",
+      "$description": "Fundo alternado"
+    },
+    "superficie": {
+      "$value": "#161616",
+      "$description": "Cards e tiles"
+    },
+    "superficie-2": {
+      "$value": "#1c1c1c",
+      "$description": "Chip de categoria e aviso flutuante"
+    },
+    "campo": {
+      "$value": "#0f0f0f",
+      "$description": "Campos e palco das demonstrações"
+    },
+    "grafite": {
+      "$value": "#262626",
+      "$description": "Divisória forte"
+    },
+    "linha": {
+      "$value": "#ececec14",
+      "$description": "Borda padrão"
+    },
+    "linha-forte": {
+      "$value": "#ececec29",
+      "$description": "Borda do botão secundário"
+    },
+    "cinza": {
+      "$value": "#8a8a8a",
+      "$description": "Texto secundário"
+    },
+    "osso": {
+      "$value": "#ececec",
+      "$description": "Texto principal, logo e botão primário"
+    },
+    "destaque-superficie": {
+      "$value": "#ececec",
+      "$description": "Tile de destaque"
+    },
+    "destaque-titulo": {
+      "$value": "#0a0a0a",
+      "$description": "Título no tile de destaque"
+    },
+    "destaque-texto": {
+      "$value": "#3a3a3a",
+      "$description": "Texto no tile de destaque"
+    },
+    "destaque-cinza": {
+      "$value": "#6b6b6b",
+      "$description": "Primeira parte do título sobre osso (novo)"
+    },
+    "sinal": {
+      "$value": "#ff4f00",
+      "$description": "Acento: conclusão e erro"
+    },
+    "disponivel": {
+      "$value": "#61db9b",
+      "$description": "Status Disponível"
+    }
+  }
+}
